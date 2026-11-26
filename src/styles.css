@@ -802,13 +802,14 @@ h1 em, h2 em { background: var(--gradient-vice); -webkit-background-clip: text; 
 
 /* One shared video backdrop, with transparent page bands. */
 :root {
-  --video-shade: color-mix(in oklch, var(--night) 68%, transparent);
+  --video-shade: color-mix(in oklch, var(--night) 84%, transparent);
+  --video-tint: color-mix(in oklch, var(--vi-purple) 16%, transparent);
   --limited-offer-background: color-mix(in oklch, var(--primary) 88%, var(--night));
 }
 .sales-page { position: relative; isolation: isolate; border-top: 0; }
 .page-video-background { position: fixed; inset: 0; z-index: -1; overflow: hidden; pointer-events: none; background: var(--night); }
-.page-video-background video { display: block; width: 100%; height: 100%; object-fit: cover; filter: blur(9px); transform: scale(1.06); }
-.page-video-background::after { content: ""; position: absolute; inset: 0; background: var(--video-shade); }
+.page-video-background video { display: block; width: 100%; height: 100%; object-fit: cover; filter: blur(7px) saturate(.72); transform: scale(1.08); }
+.page-video-background::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, color-mix(in oklch, var(--night) 78%, transparent), var(--video-shade) 45%, color-mix(in oklch, var(--background) 88%, transparent)), var(--video-tint); }
 .sales-page#inicio main > section, .sales-page#inicio .site-footer { background: transparent; background-image: none; }
 .sales-page .hero-section::before, .sales-page .hero-section::after { display: none; }
 .limited-offer-banner { display: flex; align-items: center; justify-content: center; gap: 10px; min-height: 46px; padding: 12px 18px; background: var(--limited-offer-background); color: var(--primary-foreground); font-size: 13px; font-weight: 800; text-align: center; }

@@ -11,3 +11,5 @@
 - [x] Colocar as provas sociais (prints de WhatsApp) abaixo do plano e a garantia logo depois.
 
 - [x] Atualizar garantia para 7 dias, usar somente o vídeo desfocado como fundo e destacar a oferta por tempo limitado no topo.
+- [x] Escurecer e matizar o fundo de vídeo como no anexo 2.
+- [x] Substituir Checklist imprimível e Rota otimizada pelos bônus Dinheiro e Códigos e missões, com a nova capa de Dinheiro.
