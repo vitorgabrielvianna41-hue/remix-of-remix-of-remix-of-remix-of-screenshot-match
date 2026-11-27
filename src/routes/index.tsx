@@ -1,3 +1,5 @@
+import { assetUrl } from "@/lib/asset-url";
+import cityAsset from "@/assets/vice-city-art.asset.json";
 import { createFileRoute } from "@tanstack/react-router";
 import { useState } from "react";
 import { ArrowRight, ArrowUpRight, BadgeCheck, Check, CircleDollarSign, Clock3, Eye, Layers3, ListChecks, LockKeyhole, Map, MapPin, Play, ShieldCheck, Smartphone, Trophy, X, Zap } from "lucide-react";
@@ -26,6 +28,8 @@ export const Route = createFileRoute("/")({
     { property: "og:description", content: `Sua jornada rumo à Platina e ao 100%, organizada em 150 mapas visuais. Pagamento único de R$ 10,00 e garantia de ${offer.guaranteeDays} dias.` },
     { property: "og:type", content: "website" },
     { name: "twitter:card", content: "summary_large_image" },
+    { property: "og:image", content: assetUrl(cityAsset) },
+    { name: "twitter:image", content: assetUrl(cityAsset) },
   ],
   scripts: [
     { children: 'window.pixelId = "6b08ded7958e08da2e872cb2";' },
@@ -47,17 +51,17 @@ const benefits = [
 
 
 const bonuses = [
-  { icon: CircleDollarSign, image: bonusDinheiro.url, title: "Dinheiro", text: "12 métodos para fazer dinheiro, com o ganho publicado nas fontes." },
-  { icon: ListChecks, image: mapaChecklist.url, title: "Códigos e missões", text: "18 códigos, checklist de 91 missões e 28 coisas para não perder." },
-  { icon: Trophy, image: bonusTrofeus.url, title: "Guia de troféus difíceis", text: "Dicas visuais para as conquistas que mais travam os jogadores." },
-  { icon: Zap, image: bonusAtualizacoes.url, title: "Atualizações do material", text: "Receba melhorias e novos mapas adicionados ao guia, sem custo extra." },
+  { icon: CircleDollarSign, image: assetUrl(bonusDinheiro), title: "Dinheiro", text: "12 métodos para fazer dinheiro, com o ganho publicado nas fontes." },
+  { icon: ListChecks, image: assetUrl(mapaChecklist), title: "Códigos e missões", text: "18 códigos, checklist de 91 missões e 28 coisas para não perder." },
+  { icon: Trophy, image: assetUrl(bonusTrofeus), title: "Guia de troféus difíceis", text: "Dicas visuais para as conquistas que mais travam os jogadores." },
+  { icon: Zap, image: assetUrl(bonusAtualizacoes), title: "Atualizações do material", text: "Receba melhorias e novos mapas adicionados ao guia, sem custo extra." },
 ];
 
 const testimonials = [
-  { name: "Lucas Almeida", image: depoimentoLucas.url, quote: "Gostei porque tá tudo organizado. Não preciso ficar procurando informações separadas." },
-  { name: "Felipe Souza", image: depoimentoFelipe.url, quote: "São 150 mapas mesmo kkk. Gostei de ter tudo reunido em um só lugar." },
-  { name: "Rafael Costa", image: depoimentoRafael.url, quote: "Achei muito interessante a organização dos mapas. Pra quem gosta de explorar, é muito útil." },
-  { name: "Matheus Oliveira", image: depoimentoMatheus.url, quote: "Ficou bem mais fácil visualizar as regiões e os pontos de exploração." },
+  { name: "Lucas Almeida", image: assetUrl(depoimentoLucas), quote: "Gostei porque tá tudo organizado. Não preciso ficar procurando informações separadas." },
+  { name: "Felipe Souza", image: assetUrl(depoimentoFelipe), quote: "São 150 mapas mesmo kkk. Gostei de ter tudo reunido em um só lugar." },
+  { name: "Rafael Costa", image: assetUrl(depoimentoRafael), quote: "Achei muito interessante a organização dos mapas. Pra quem gosta de explorar, é muito útil." },
+  { name: "Matheus Oliveira", image: assetUrl(depoimentoMatheus), quote: "Ficou bem mais fácil visualizar as regiões e os pontos de exploração." },
 ];
 
 const faqs = [

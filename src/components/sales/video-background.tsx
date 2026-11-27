@@ -1,3 +1,4 @@
+import { assetUrl } from "@/lib/asset-url";
 import { useEffect, useRef } from "react";
 import backgroundVideo from "@/assets/gta-jornada-fundo.mp4.asset.json";
 import backgroundPoster from "@/assets/gta-jornada-poster.jpg.asset.json";
@@ -23,6 +24,6 @@ export function VideoBackground() {
   }, []);
 
   return <div className="page-video-background" aria-hidden="true">
-    <video ref={videoRef} src={backgroundVideo.url} poster={backgroundPoster.url} muted loop playsInline preload="auto" tabIndex={-1} />
+    <video ref={videoRef} src={assetUrl(backgroundVideo)} poster={assetUrl(backgroundPoster)} muted loop playsInline preload="auto" tabIndex={-1} />
   </div>;
 }

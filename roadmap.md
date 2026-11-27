@@ -1,5 +1,7 @@
 # Página de vendas
 
+- [x] Corrigir imagens e vídeo para hospedagem externa na Vercel e verificar o carregamento público.
+
 - [x] Criar identidade visual e arte original da capa.
 - [x] Implementar as dez seções do briefing, prévias e FAQ.
 - [x] Validar preço e funcionamento em computador e celular.

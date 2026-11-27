@@ -30,6 +30,7 @@ use the editor.
 <!-- LOVABLE:END -->
 
 ## Application rules
+- Resolve Lovable media pointers through the public project asset origin in `src/lib/asset-url.ts`; relative asset gateway paths do not work on external hosts such as Vercel.
 - Keep the sales page at the index route and its reusable presentation pieces in `src/components/sales`; the requested experience is a single scrolling page.
 - Centralize offer values in a browser-safe configuration module so pricing and purchase actions remain consistent.
 - Keep the decorative page video in a reusable sales component with muted inline playback and reduced-motion handling; transparent page bands expose one shared background without blocking controls.
