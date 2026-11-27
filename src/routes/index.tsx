@@ -26,6 +26,11 @@ export const Route = createFileRoute("/")({
     { property: "og:description", content: `Sua jornada rumo à Platina e ao 100%, organizada em 150 mapas visuais. Pagamento único de R$ 10,00 e garantia de ${offer.guaranteeDays} dias.` },
     { property: "og:type", content: "website" },
     { name: "twitter:card", content: "summary_large_image" },
+  ],
+  scripts: [
+    { children: 'window.pixelId = "6b08ded7958e08da2e872cb2";' },
+    { src: "https://cdn.utmify.com.br/scripts/pixel/pixel.js", async: true, defer: true },
+    { src: "https://cdn.utmify.com.br/scripts/utms/latest.js", async: true, defer: true, "data-utmify-prevent-xcod-sck": "", "data-utmify-prevent-subids": "" },
   ] }),
 });
 
