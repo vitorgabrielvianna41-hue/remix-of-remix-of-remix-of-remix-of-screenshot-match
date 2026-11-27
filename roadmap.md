@@ -3,7 +3,7 @@
 - [x] Criar identidade visual e arte original da capa.
 - [x] Implementar as dez seções do briefing, prévias e FAQ.
 - [x] Validar preço e funcionamento em computador e celular.
-- [ ] Conectar link de compra — aguarda URL do usuário.
+- [x] Conectar link de compra — checkout Wiapy do usuário.
 - [x] Incluir garantia de 7 dias na oferta e FAQ.
 - [x] Remover menu superior e reorganizar a página conforme o anexo 2.
 - [x] Simplificar a headline e conferir a nova apresentação no computador e celular.

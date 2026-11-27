@@ -3,7 +3,7 @@ export const offer = {
   priceInCents: 1000,
   mapCount: 150,
   guaranteeDays: 7,
-  checkoutUrl: null as string | null,
+  checkoutUrl: "https://pay.wiapy.com/6b08e0ebf3f790ea29bb7b27",
   paymentType: "single" as const,
 };
 
