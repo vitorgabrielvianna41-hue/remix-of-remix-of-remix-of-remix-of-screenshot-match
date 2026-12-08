@@ -16,3 +16,5 @@
 - [x] Escurecer e matizar o fundo de vídeo como no anexo 2.
 - [x] Substituir Checklist imprimível e Rota otimizada pelos bônus Dinheiro e Códigos e missões, com a nova capa de Dinheiro.
 - [x] Aumentar o botão da primeira dobra e redesenhar a garantia com selo maior e layout aberto.
+
+- [x] Trocar os depoimentos pelas quatro conversas enviadas pelo vendedor, com legenda "Cliente verificado".
